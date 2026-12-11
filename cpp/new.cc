@@ -95,7 +95,7 @@ int main( void )
   // call our overloaded new operator directly
   void * raw2 = operator new( 10, nothrow );
 
-  // seperate `new` into allocation & ctor
+  // separate `new` into allocation & ctor
   void * b_mem = operator new( sizeof( B ) );
   // - allows us to call B Ctor without an allocation.
   B * b = new (b_mem) B()
